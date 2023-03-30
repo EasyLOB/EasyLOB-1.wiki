@@ -6,8 +6,6 @@
 
 ### **: EasyLOB 1 is DEPRECATED :**
 
-### News and Blogs are available at [EasyLOB Web Site](http://www.easylob.com)
-
 ## Contents
 
 1. [What is EasyLOB?](#what-is-easylob)
