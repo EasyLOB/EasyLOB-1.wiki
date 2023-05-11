@@ -2,9 +2,9 @@
 
 ### EasyLOB 3 Wiki is available at [EasyLOB 3 Wiki](https://github.com/EasyLOB/EasyLOB-3/wiki)
 
-### **: EasyLOB 2 is DEPRECATED :** ~~EasyLOB 2 Wiki is available at [EasyLOB 2 Wiki](https://github.com/EasyLOB/EasyLOB-2/wiki)~~
+### **: EasyLOB 2 is DEPRECATED :** EasyLOB 2 Wiki is available at [EasyLOB 2 Wiki](https://github.com/EasyLOB/EasyLOB-2/wiki)
 
-### **: EasyLOB 1 is DEPRECATED :**
+### **: EasyLOB 1 is DEPRECATED :** EasyLOB 1 Wiki is available at [EasyLOB 1 Wiki](https://github.com/EasyLOB/EasyLOB-1/wiki)
 
 ## Contents
 
